@@ -1,0 +1,70 @@
+﻿body {
+    font-family: Segoe UI, Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    transition: background .3s, color .3s;
+}
+
+nav a {
+    margin-right: 15px;
+}
+
+.news {
+    padding: 12px 16px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.date {
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
+.message {
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
+.theme-light {
+    background: #ffffff;
+    color: #222222;
+}
+
+    .theme-light a {
+        color: #0056b3;
+    }
+
+    .theme-light .news {
+        background: #f3f3f3;
+    }
+
+    .theme-light .message {
+        background: #d4edda;
+        color: #155724;
+    }
+
+.theme-dark {
+    background: #1e1e1e;
+    color: #e0e0e0;
+}
+
+    .theme-dark a {
+        color: #66b3ff;
+    }
+
+    .theme-dark .news {
+        background: #2d2d2d;
+    }
+
+    .theme-dark .message {
+        background: #264d32;
+        color: #c8f0d0;
+    }

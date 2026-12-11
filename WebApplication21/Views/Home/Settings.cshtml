@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Настройки чтения";
+    string theme = ViewBag.Theme;
+}
+
+<h2>Настройки чтения</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="message">@TempData["Message"]</div>
+}
+
+<form asp-action="Settings" method="post">
+    <p>Выберите способ чтения блога:</p>
+
+    <label>
+        <input type="radio" name="theme" value="light" @(theme == "light" ? "checked" : "") />
+        Светлая тема
+    </label><br />
+
+    <label>
+        <input type="radio" name="theme" value="dark" @(theme == "dark" ? "checked" : "") />
+        Тёмная тема
+    </label><br /><br />
+
+    <button type="submit">Сохранить</button>
+</form>

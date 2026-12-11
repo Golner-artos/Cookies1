@@ -1,0 +1,27 @@
+﻿@using WebApplication21.Models
+@{
+    // Тема берётся из cookie при каждом запросе
+    var theme = ReadingSettings.Normalize(
+        Context.Request.Cookies[ReadingSettings.CookieName]);
+}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] — Мой блог</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="theme-@theme">
+    <header>
+        <h1>Мой блог</h1>
+        <nav>
+            <a asp-controller="Home" asp-action="Index">Новости</a>
+            <a asp-controller="Home" asp-action="Settings">Настройки чтения</a>
+        </nav>
+    </header>
+    <main>
+        @RenderBody()
+    </main>
+    <footer>© @DateTime.Now.Year Мой блог</footer>
+</body>
+</html>
